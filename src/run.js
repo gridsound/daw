@@ -18,7 +18,7 @@ new Promise( resolve => {
 		.$disabled( false );
 } )
 	.then( () => gswaContext.$resume() )
-	.then( () => GSUloadJSFile( "assets/gsuiLibrarySamples-v1.js" ) )
+	.then( () => GSUloadJSFile( "assets/gsuiLibrarySamples-v2.js" ) )
 	.then( () => GSUloadJSFile( "assets/gsuiWaveletList-v1.js" ) )
 	.then( () => {
 		const daw = new GSDAW();
